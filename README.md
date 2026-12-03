@@ -73,12 +73,12 @@
 
 * [django-xadmin, star:2016](https://github.com/sshwsfc/django-xadmin/) ⭐ 4,738 | 🐛 385 | 🌐 Python | 📅 2025-12-16 - 一个 Django admin 的替代器，并附带很多不错的功能特性，完全支持用插件扩展，绚丽的 UI 基于 Twitter Bootstrap。
 * [django-grappelli, star:2087](https://github.com/sehmaschine/django-grappelli/) ⭐ 3,949 | 🐛 4 | 🌐 HTML | 📅 2026-10-28 - 可用于 Django 管理界面的一个绚丽皮肤。
-* [django-simpleui, star:1411](https://github.com/newpanjing/simpleui/) ⭐ 3,828 | 🐛 7 | 🌐 Python | 📅 2026-01-13 - 可用于 Django 管理界面的一个Vue+Element-ui的现代主题。
-* [django-jet, star:791](https://github.com/geex-arts/django-jet) ⭐ 3,616 | 🐛 303 | 🌐 Python | 📅 2025-11-26 - 可用于管理界面的现代模板，并增强了功能。
+* [django-simpleui, star:1411](https://github.com/newpanjing/simpleui/) ⭐ 3,829 | 🐛 7 | 🌐 Python | 📅 2026-01-13 - 可用于 Django 管理界面的一个Vue+Element-ui的现代主题。
+* [django-jet, star:791](https://github.com/geex-arts/django-jet) ⭐ 3,617 | 🐛 303 | 🌐 Python | 📅 2025-11-26 - 可用于管理界面的现代模板，并增强了功能。
 * [django-material, star:1037](https://github.com/viewflow/django-material) ⭐ 2,531 | 🐛 21 | 🌐 JavaScript | 📅 2026-05-02 - Material 风格的 Django 表单和管理界面。是模板驱动的。
 * [django-suit, star:1226](https://github.com/darklow/django-suit/) ⭐ 2,403 | 🐛 302 | 🌐 SCSS | 📅 2025-05-27 - 可用于 Django 管理界面的一个现代主题。
 * [django-admin-interface, star:75](https://github.com/fabiocaccamo/django-admin-interface) ⭐ 2,050 | 🐛 24 | 🌐 Python | 📅 2026-12-01 - 终级管理界面，它基于现代扁平式风格，能让你通过管理界面自身定制它的主题、logo 和配色。
-* [django-hijack, star:542](https://github.com/arteria/django-hijack/) ⭐ 1,743 | 🐛 6 | 🌐 Python | 📅 2026-12-01 - 允许超级用户以其他用户微分登录和操作。
+* [django-hijack, star:542](https://github.com/arteria/django-hijack/) ⭐ 1,743 | 🐛 3 | 🌐 Python | 📅 2026-12-03 - 允许超级用户以其他用户微分登录和操作。
 * [django-admin-bootstrapped, star:1360](https://github.com/django-admin-bootstrapped/django-admin-bootstrapped/) ⭐ 1,569 | 🐛 36 | 🌐 HTML | 📅 2021-08-15 - 一种基于 Twitter Bootstrap 的 Django 管理界面主题。
 * [django-admin2, star:952](https://github.com/pydanny/django-admin2/) ⭐ 1,187 | 🐛 43 | 🌐 Python | 📅 2026-11-11 - django.contrib.admin 的一个可扩展、能适配的版本。
 * [django-admin-tools, star:221](https://github.com/django-admin-tools/django-admin-tools) ⭐ 889 | 🐛 23 | 🌐 Python | 📅 2026-11-04 - 一个关于默认 Django 管理界面的扩展/工具的集合。
@@ -113,11 +113,11 @@
 
 *增强或扩展了 Django 认证方法的相关包。*
 
-* [django-allauth, star:3000](https://github.com/pennersr/django-allauth/) ⭐ 10,388 | 🐛 2 | 🌐 Python | 📅 2026-11-25 - 一套完整的 Django 应用，解决认证，注册，帐户管理及第三方（社交）帐户认证。
+* [django-allauth, star:3000](https://github.com/pennersr/django-allauth/) ⭐ 10,389 | 🐛 2 | 🌐 Python | 📅 2026-11-25 - 一套完整的 Django 应用，解决认证，注册，帐户管理及第三方（社交）帐户认证。
 * [python-social-auth, star:2639](https://github.com/omab/python-social-auth/) ⭐ 2,799 | 🐛 24 | 🌐 Python | 📅 2022-07-01 - Python Social Auth 是一个很容易设置的社交认证/注册机制，它支持多个框架和认证提供商。
 * [django-rest-auth, star:793](https://github.com/Tivix/django-rest-auth) ⭐ 2,409 | 🐛 229 | 🌐 Python | 📅 2024-03-13 -  一组 REST API，用于处理用户注册和认证任务。
 * [django-two-factor-auth, star:391](https://github.com/Bouke/django-two-factor-auth/) ⭐ 1,886 | 🐛 105 | 🌐 Python | 📅 2026-11-23 - 用户友好的双因子认证。
-* [django-organizations, star:338](https://github.com/bennylope/django-organizations) ⭐ 1,363 | 🐛 20 | 🌐 Python | 📅 2026-11-01 - Django 项目的多用户帐户功能。
+* [django-organizations, star:338](https://github.com/bennylope/django-organizations) ⭐ 1,363 | 🐛 21 | 🌐 Python | 📅 2026-11-01 - Django 项目的多用户帐户功能。
 * [django-userena, star:1171](https://github.com/bread-and-pepper/django-userena/) ⚠️ Archived - Django 的帐户应用，使用极其简单。
 * [django-registration, star:554](https://github.com/macropin/django-registration/) ⭐ 966 | 🐛 6 | 🌐 Python | 📅 2025-10-09 -  一个简单的 Django 用户注册应用，意在使用户注册过程尽可以简单。
 * [django-otp, bitbucket forks:39](https://bitbucket.org/psagers/django-otp/) - 一个可插拔框架，用于为 Django 添加使用一次性密码的双因子认证。
@@ -138,7 +138,7 @@
 *用于创建和管理 blog 应用的包。*
 
 * [django-blog-zinnia, star:1430](https://github.com/Fantomas42/django-blog-zinnia) ⭐ 2,121 | 🐛 40 | 🌐 Python | 📅 2024-05-03 -  一个简单而且强大，又非常容易扩展的应用，用于管理 Django 网站中的 blog。
-* [puput, star:184](https://github.com/APSL/puput) ⭐ 661 | 🐛 15 | 🌐 Python | 📅 2026-04-13 - 一个 用 [Wagtail](https://github.com/wagtail/wagtail) ⭐ 20,746 | 🐛 1,017 | 🌐 Python | 📅 2026-11-27 实现的 Django blog 应用。
+* [puput, star:184](https://github.com/APSL/puput) ⭐ 661 | 🐛 15 | 🌐 Python | 📅 2026-04-13 - 一个 用 [Wagtail](https://github.com/wagtail/wagtail) ⭐ 20,766 | 🐛 1,017 | 🌐 Python | 📅 2026-11-27 实现的 Django blog 应用。
 
 ## 样板
 
@@ -192,8 +192,8 @@
 
 *有助于查找 Bug 的包。*
 
-* [sentry, star:12408](https://github.com/getsentry/sentry) ⭐ 45,911 | 🐛 2,250 | 🌐 Python | 📅 2026-12-02 - 一个现代的错误记录和聚合平台。
-* [django-debug-toolbar, star:4136](https://github.com/django-debug-toolbar/django-debug-toolbar/) ⭐ 8,378 | 🐛 72 | 🌐 Python | 📅 2026-11-30 - 可配置的一组面板，可显示有关当前请求/应答中的许多调试信息。
+* [sentry, star:12408](https://github.com/getsentry/sentry) ⭐ 45,923 | 🐛 2,278 | 🌐 Python | 📅 2026-12-03 - 一个现代的错误记录和聚合平台。
+* [django-debug-toolbar, star:4136](https://github.com/django-debug-toolbar/django-debug-toolbar/) ⭐ 8,379 | 🐛 72 | 🌐 Python | 📅 2026-11-30 - 可配置的一组面板，可显示有关当前请求/应答中的许多调试信息。
 * [django-silk, star:905](https://github.com/django-silk/silk) ⭐ 5,004 | 🐛 136 | 🌐 Python | 📅 2026-11-16 - Django 中非常易用的剖析工具。
 * [django-devserver, star:1190](https://github.com/dcramer/django-devserver/) ⭐ 1,261 | 🐛 59 | 🌐 Python | 📅 2020-02-26 - Django 内置 runserver 的简单替代者（1 年未更新）。
 * [nplusone, star:262](https://github.com/jmcarp/nplusone/) ⭐ 1,070 | 🐛 23 | 🌐 Python | 📅 2022-11-25 - 自动检测 Django（及其它 ORM）中的 n+1 查询问题。
@@ -203,7 +203,7 @@
 
 *有助于管理邮件发送的包。*
 
-* [django-ses, star:475](https://github.com/django-ses/django-ses) ⭐ 1,100 | 🐛 51 | 🌐 Python | 📅 2026-11-25 - 使用 Amazon Simple Email Service 的 Django 邮件后端。
+* [django-ses, star:475](https://github.com/django-ses/django-ses) ⭐ 1,100 | 🐛 52 | 🌐 Python | 📅 2026-11-25 - 使用 Amazon Simple Email Service 的 Django 邮件后端。
 * [django-post\_office, star:331](https://github.com/ui/django-post_office/) ⭐ 1,095 | 🐛 103 | 🌐 Python | 📅 2026-11-14 - 一个用于发送和管理邮件的简单 Django 应用，支持模板，并能很容易与任务队伍集成。
 * [django-templated-email, star:291](https://github.com/BradWhittington/django-templated-email) ⭐ 780 | 🐛 6 | 🌐 Python | 📅 2025-09-29 - 一个 Django 模板，能很容易地发送模板型邮件，可以使用 django 模板，或事务型邮件提供商（如 mailchimp, silverpop 等）。
 * [django-drip, star:543](https://github.com/zapier/django-drip) ⚠️ Archived - Django Admin based management for drip email campaigns（2 年未更新）。
@@ -247,7 +247,7 @@
 *扩展表单功能或添加亲的表单类型的相关包。*
 
 * [django-crispy-forms, star:2756](https://github.com/maraujop/django-crispy-forms/) ⭐ 5,149 | 🐛 77 | 🌐 Python | 📅 2026-11-08 - 实现 DRY Django 表单的最好方式。该应用提供的 Tag 和 Filter 能让你快速将表单呈现成 div 格式，同时又提供大量的功能来配置和控制呈现的 HTML。
-* [django-bootstrap3, star:1731](https://github.com/dyve/django-bootstrap3/) ⭐ 2,325 | 🐛 1 | 🌐 Python | 📅 2026-11-13 - 以 Django 的方式，在 Django 模板中使用 Bootstrap。
+* [django-bootstrap3, star:1731](https://github.com/dyve/django-bootstrap3/) ⭐ 2,325 | 🐛 3 | 🌐 Python | 📅 2026-12-03 - 以 Django 的方式，在 Django 模板中使用 Bootstrap。
 * [django-autocomplete-light, star:794](https://github.com/yourlabs/django-autocomplete-light/) ⭐ 1,869 | 🐛 209 | 🌐 Python | 📅 2026-09-09 - django-autocomplete-light 的目标是在 Django 项目中快速而适当地实现自动填充功能。
 * [django-floppyforms, star:681](https://github.com/gregmuellegger/django-floppyforms/) ⭐ 834 | 🐛 41 | 🌐 Python | 📅 2026-11-11 - django-floppyforms 这个应用能让你完全控制表单的呈现结果。表单 API 和功能与 Django 的完全相同，主要的不同在同它的表单项和表单组件是在模板中呈现的，而不是使用字符串处理完成，因此它能让你在使用 Django 模板中完成控制输出的结果。
 * [django-bootstrap-form, star:485](https://github.com/tzangms/django-bootstrap-form/) ⭐ 556 | 🐛 41 | 🌐 HTML | 📅 2024-03-07 - 将 Twitter Bootstrap 使用到 Django 表单中。
@@ -317,7 +317,7 @@
 
 *创建报表相关的包。*
 
-* [WeasyPrint, star:3.7K](https://github.com/Kozea/WeasyPrint) ⭐ 9,822 | 🐛 157 | 🌐 Python | 📅 2026-11-28 - WeasyPrint 是 Web 开发人才创建 PDF 文档的智能方案。它能将简单的 HTML 页面转换成精致的统计报表、收据等。
+* [WeasyPrint, star:3.7K](https://github.com/Kozea/WeasyPrint) ⭐ 9,829 | 🐛 158 | 🌐 Python | 📅 2026-12-02 - WeasyPrint 是 Web 开发人才创建 PDF 文档的智能方案。它能将简单的 HTML 页面转换成精致的统计报表、收据等。
 * [django-report-builder, star:453](https://github.com/burke-software/django-report-builder/) ⭐ 766 | 🐛 42 | 🌐 Python | 📅 2024-08-20 - Django ORM 的一个用户界面。能构建自定义的查询并显示结果。目标用户是系统管理员及不会编程的终端用户。
 * [django-model-report, star:156](https://github.com/juanpex/django-model-report/) ⭐ 216 | 🐛 23 | 🌐 JavaScript | 📅 2021-06-10 - 一个集成了 highcharts 的 Django 报表应用。
 
@@ -338,7 +338,7 @@
 
 *为项目提供搜索能力的包。*
 
-* [django-haystack, star:2181](https://github.com/django-haystack/django-haystack) ⭐ 3,722 | 🐛 585 | 🌐 Python | 📅 2026-11-30 - Django 中的模块化搜索包。
+* [django-haystack, star:2181](https://github.com/django-haystack/django-haystack) ⭐ 3,722 | 🐛 586 | 🌐 Python | 📅 2026-11-30 - Django 中的模块化搜索包。
 * [django-watson, star:577](https://github.com/etianen/django-watson/) ⭐ 1,248 | 🐛 26 | 🌐 Python | 📅 2024-08-14 - 快速的多数据模式的全文搜索插件。
 * [djorm-ext-pgfulltext, star:237](https://github.com/linuxlewis/djorm-ext-pgfulltext) ⭐ 250 | 🐛 37 | 🌐 Python | 📅 2020-03-10 - PostgreSQL 全文搜索与 django orm 整合（1 年未更新）。
 
@@ -361,7 +361,7 @@
 
 \*帮助改善项目 SEO ( 搜索引擎优化 ) 的包。
 
-* [django-meta, star:144](https://github.com/nephila/django-meta/) ⭐ 551 | 🐛 24 | 🌐 Python | 📅 2026-12-01 - 一个可插拔的应用，Django 开发人员可以用它来快速地将 meta 标签和 OpenGraph, Twitter, 和 Google Plus 属性添加到他们的 HTML 页面中。
+* [django-meta, star:144](https://github.com/nephila/django-meta/) ⭐ 551 | 🐛 24 | 🌐 Python | 📅 2026-12-02 - 一个可插拔的应用，Django 开发人员可以用它来快速地将 meta 标签和 OpenGraph, Twitter, 和 Google Plus 属性添加到他们的 HTML 页面中。
 * [django-robots, star:205](https://github.com/jazzband/django-robots) ⭐ 474 | 🐛 12 | 🌐 Python | 📅 2026-11-18 - 一个用于管理 robots.txt 文件的应用，它遵循 robots 扩展协议。
 * [django-seo2, star:34](https://github.com/romansalin/django-seo2/) ⭐ 63 | 🐛 27 | 🌐 Python | 📅 2022-03-10 - 提供了一组工具来管理 Django 站点的搜索引擎优化 (SEO) 元数据。
 
@@ -370,8 +370,8 @@
 *用来管理项目的配置的包。*
 
 * [django-environ, star:667](https://github.com/joke2k/django-environ) ⭐ 3,172 | 🐛 88 | 🌐 Python | 📅 2026-11-30 - 能让你使用 12factor 的环境变量来配置你的 Django 应用。
-* [python-decouple, star:386](https://github.com/henriquebastos/python-decouple/) ⭐ 3,034 | 🐛 27 | 🌐 Python | 📅 2024-11-28 - 严格地将配置与代码分离。
-* [django-constance, star:730](https://github.com/jazzband/django-constance) ⭐ 1,853 | 🐛 19 | 🌐 Python | 📅 2026-12-01 - 一个能将动态设置信息存储在可插拔后端（内置 Redis 和 Django 数据模型后端）的 Django 应用，并已与 Django 后台管理应用整合。
+* [python-decouple, star:386](https://github.com/henriquebastos/python-decouple/) ⭐ 3,033 | 🐛 27 | 🌐 Python | 📅 2024-11-28 - 严格地将配置与代码分离。
+* [django-constance, star:730](https://github.com/jazzband/django-constance) ⭐ 1,854 | 🐛 19 | 🌐 Python | 📅 2026-12-01 - 一个能将动态设置信息存储在可插拔后端（内置 Redis 和 Django 数据模型后端）的 Django 应用，并已与 Django 后台管理应用整合。
 * [django-split-settings, star:131](https://github.com/sobolevn/django-split-settings) ⭐ 1,202 | 🐛 6 | 🌐 Python | 📅 2026-11-24 - 将 Django 设置信息组织到多个文件和目录中。能容易地实现对设置的覆盖和修改。能使用通配符和可选的设置文件。
 * [django-configurations, star:512](https://github.com/jazzband/django-configurations) ⭐ 1,136 | 🐛 66 | 🌐 Python | 📅 2026-11-11 - 一个依据广为接受的编程模式来组织 Django 项目配置信息的辅助包。
 
@@ -387,35 +387,35 @@
 
 ## 标签
 
-* [django-taggit, star:1644](https://github.com/alex/django-taggit/) ⭐ 3,442 | 🐛 117 | 🌐 Python | 📅 2026-11-11 - Django 的简单标签应用。
+* [django-taggit, star:1644](https://github.com/alex/django-taggit/) ⭐ 3,443 | 🐛 118 | 🌐 Python | 📅 2026-11-11 - Django 的简单标签应用。
 * [django-taggit-helpers, star:17](https://github.com/mfcovington/django-taggit-helpers) ⭐ 31 | 🐛 5 | 🌐 Python | 📅 2023-09-28 - django-taggit 标签的 Django 后台管理辅助类（1 年未更新）。
 
 ## 任务队列
 
 *能更容易使用任务/后台队队的包。*
 
-* [huey, star:1190](https://github.com/coleifer/huey/) ⭐ 6,073 | 🐛 0 | 🌐 Python | 📅 2026-11-05 - 一个 Python 中的小型多线程任务队列。
-* [django-rq, star:620](https://github.com/ui/django-rq) ⭐ 1,951 | 🐛 111 | 🌐 Python | 📅 2026-12-02 - 在你的 Django 项目监测和使用 [RQ](http://python-rq.org) 的最简单方法。
+* [huey, star:1190](https://github.com/coleifer/huey/) ⭐ 6,072 | 🐛 0 | 🌐 Python | 📅 2026-11-05 - 一个 Python 中的小型多线程任务队列。
+* [django-rq, star:620](https://github.com/ui/django-rq) ⭐ 1,952 | 🐛 111 | 🌐 Python | 📅 2026-12-02 - 在你的 Django 项目监测和使用 [RQ](http://python-rq.org) 的最简单方法。
 * [django-q, star:477](https://github.com/Koed00/django-q) ⭐ 1,878 | 🐛 326 | 🌐 Python | 📅 2024-08-13 - 一个 Django 多进程任务队列。
-* [django-celery, star:1011](https://github.com/celery/django-celery) ⭐ 1,547 | 🐛 82 | 🌐 Python | 📅 2025-05-20 - Celery 与 Django 集成。(Celery 3.1+ 已不再需要该包)
+* [django-celery, star:1011](https://github.com/celery/django-celery) ⭐ 1,546 | 🐛 82 | 🌐 Python | 📅 2025-05-20 - Celery 与 Django 集成。(Celery 3.1+ 已不再需要该包)
 
 ## 测试
 
 *有助于测试代码或创建测试数据的包。*
 
-* [factory\_boy, star:2.2k](https://github.com/FactoryBoy/factory_boy) ⭐ 3,809 | 🐛 218 | 🌐 Python | 📅 2026-01-01 - factory\_boy is a fixtures replacement based on thoughtbot's factory\_bot。
-* [factory\_boy, star:1150](https://github.com/rbarrois/factory_boy/) ⭐ 3,809 | 🐛 218 | 🌐 Python | 📅 2026-01-01 - Python test fixtures 一个替代器。
+* [factory\_boy, star:2.2k](https://github.com/FactoryBoy/factory_boy) ⭐ 3,810 | 🐛 219 | 🌐 Python | 📅 2026-01-01 - factory\_boy is a fixtures replacement based on thoughtbot's factory\_bot。
+* [factory\_boy, star:1150](https://github.com/rbarrois/factory_boy/) ⭐ 3,810 | 🐛 219 | 🌐 Python | 📅 2026-01-01 - Python test fixtures 一个替代器。
 * [splinter, star:1355](https://github.com/cobrateam/splinter/) ⭐ 2,746 | 🐛 58 | 🌐 Python | 📅 2025-08-16 - Web 应用的一个 Python 测试框架。
-* [pytest-django, star:308](https://github.com/pytest-dev/pytest-django) ⭐ 1,548 | 🐛 199 | 🌐 Python | 📅 2026-12-01 - pytest 的一个 Django 插件。
+* [pytest-django, star:308](https://github.com/pytest-dev/pytest-django) ⭐ 1,550 | 🐛 200 | 🌐 Python | 📅 2026-12-01 - pytest 的一个 Django 插件。
 * [mixer, star:395](https://github.com/klen/mixer) ⭐ 952 | 🐛 58 | 🌐 Python | 📅 2026-12-01 - 一个用来产生 Django 或 SQLAlchemy 数据模型实例的应用。能快速便捷地创建测试数据。
 * [django-jenkins, star:799](https://github.com/kmmbvnr/django-jenkins) ⭐ 935 | 🐛 19 | 🌐 Python | 📅 2022-03-29 - 在 Django 中即插即用 jenkins 进行持续集成。
 * [model-mommy, star:660](https://github.com/vandersonmota/model_mommy/) ⚠️ Archived - 为进行更好地测试提供了智能 fixtures。
 * [django-nose, star:743](https://github.com/django-nose/django-nose/) ⭐ 882 | 🐛 102 | 🌐 Python | 📅 2026-11-17 - 使用 nose 进行测试。
 * [django-test-plus, star:208](https://github.com/revsys/django-test-plus) ⭐ 630 | 🐛 4 | 🌐 Python | 📅 2026-10-13 - 增强了 Django 默认的 TestCase 的功能，能极大减少样板代码。
 * [django-dynamic-fixture, star:252](https://github.com/paulocheque/django-dynamic-fixture) ⭐ 387 | 🐛 9 | 🌐 Python | 📅 2024-10-10 - 可为测试目的动态地创建数据模拟实例。
-* [django-faker, star:144](https://github.com/joke2k/django-faker/) ⭐ 255 | 🐛 20 | 🌐 Python | 📅 2023-01-30 - 使用 [Fake-factory](https://github.com/joke2k/faker/) ⭐ 19,502 | 🐛 72 | 🌐 Python | 📅 2026-11-20 来创建测试数据（2 年未更新）。
+* [django-faker, star:144](https://github.com/joke2k/django-faker/) ⭐ 255 | 🐛 20 | 🌐 Python | 📅 2023-01-30 - 使用 [Fake-factory](https://github.com/joke2k/faker/) ⭐ 19,506 | 🐛 72 | 🌐 Python | 📅 2026-12-02 来创建测试数据（2 年未更新）。
 * [mock-django, star:191](https://github.com/dcramer/mock-django) ⭐ 226 | 🐛 12 | 🌐 Python | 📅 2023-05-31 - 一个简单的库，能为诸如 ORM 等一些 Django 行为设置模拟信息（1 年未更新）。
-* [behave-django, star:29](https://github.com/behave/behave-django) ⭐ 216 | 🐛 8 | 🌐 Python | 📅 2026-07-07 - 将行为驱动开发 ([Behave BDD](https://pypi.python.org/pypi/behave)) 集成到 Django 中。
+* [behave-django, star:29](https://github.com/behave/behave-django) ⭐ 216 | 🐛 10 | 🌐 Python | 📅 2026-07-07 - 将行为驱动开发 ([Behave BDD](https://pypi.python.org/pypi/behave)) 集成到 Django 中。
 * [django-behave, star:173](https://github.com/django-behave/django-behave/) ⭐ 194 | 🐛 18 | 🌐 Python | 📅 2022-12-22 - Behave BDD 模块的 TestRunner。
 * [django-slowtests, star:106](https://github.com/realpython/django-slow-tests) ⭐ 178 | 🐛 8 | 🌐 Python | 📅 2021-11-23 - 定位出最慢的测试。
 * [django-selenium, star:84](https://github.com/dragoon/django-selenium/) ⭐ 89 | 🐛 2 | 🌐 Python | 📅 2020-03-24 - 支持用 Selenium 测试。
@@ -485,15 +485,15 @@
 ## 其它
 
 * [django-extensions, star:3111](https://github.com/django-extensions/django-extensions/) ⭐ 6,806 | 🐛 234 | 🌐 Python | 📅 2026-08-31 - 该仓库收集了有关 Django 框架的全局自定义管理扩展功能，提供的管理功能 shell\_plus 能在 django shell 中自动加载所有已安装应用的模型类。
-* [django-cors-headers, star:1435](https://github.com/ottoyiu/django-cors-headers) ⭐ 5,581 | 🐛 9 | 🌐 Python | 📅 2026-11-04 - 一个用于处理跨源资源共享(CORS) 所需的服务器头的 Django 应用。
+* [django-cors-headers, star:1435](https://github.com/ottoyiu/django-cors-headers) ⭐ 5,582 | 🐛 9 | 🌐 Python | 📅 2026-11-04 - 一个用于处理跨源资源共享(CORS) 所需的服务器头的 Django 应用。
 * [django-filter, star:1743](https://github.com/alex/django-filter/) ⭐ 4,690 | 🐛 95 | 🌐 Python | 📅 2026-10-03 - 一个通用的系统，能基于用户选择过滤 Django QuerySets。
 * [django-sql-explorer, star:1251](https://github.com/epantry/django-sql-explorer/) ⭐ 2,875 | 🐛 51 | 🌐 Python | 📅 2026-11-01 - 能通过 SQL 查询进行数据共享更加容易。
-* [django-activity-stream, star:1181](https://github.com/justquick/django-activity-stream/) ⭐ 2,436 | 🐛 25 | 🌐 Python | 📅 2025-12-15 - 基于站点上的行为创建通用的活动流。用户可关注任何行为者的个人活动流。
+* [django-activity-stream, star:1181](https://github.com/justquick/django-activity-stream/) ⭐ 2,437 | 🐛 25 | 🌐 Python | 📅 2025-12-15 - 基于站点上的行为创建通用的活动流。用户可关注任何行为者的个人活动流。
 * [django-braces, star:1220](https://github.com/brack3t/django-braces/) ⭐ 2,013 | 🐛 10 | 🌐 Python | 📅 2025-03-18 - 可复用的，通用的 Django  mixins。
 * [django-hackathon-starter, star:1005](https://github.com/DrkSephy/django-hackathon-starter) ⭐ 1,609 | 🐛 20 | 🌐 Python | 📅 2020-03-05 - Django Web 应用的样板，包含各种社交认证方法和许多流行 API 的例子。（1 年未更新）
 * [django-ratelimit, star:336](https://github.com/jsocol/django-ratelimit/) ⭐ 1,156 | 🐛 45 | 🌐 Python | 📅 2024-07-11 - 为限速率视图提供了一个装饰器。可基于 IP 地址或请求中的某项（GET 或 POST 中的变量）进行限制。
 * [django-dynamic-scraper, star:552](https://github.com/holgerd77/django-dynamic-scraper/) ⭐ 1,151 | 🐛 40 | 🌐 Python | 📅 2022-02-19 - 能通过 Django 管理界面创建 Scrapy 抓取器。
-* [django-ipware, star:323](https://github.com/un33k/django-ipware) ⭐ 1,061 | 🐛 0 | 🌐 Python | 📅 2026-11-29 - 一个用于获取用户 IP 地址的 Django 应用。
+* [django-ipware, star:323](https://github.com/un33k/django-ipware) ⭐ 1,062 | 🐛 0 | 🌐 Python | 📅 2026-11-29 - 一个用于获取用户 IP 地址的 Django 应用。
 * [django-recaptcha, star:391](https://github.com/praekelt/django-recaptcha/) ⭐ 1,029 | 🐛 27 | 🌐 Python | 📅 2026-11-16 - Django reCAPTCHA 表单项/组件集成应用。
 * [django-solo, star:273](https://github.com/lazybird/django-solo/) ⭐ 966 | 🐛 10 | 🌐 Python | 📅 2026-11-17 - 有助于使用单例 -- 全局设置等那些你想在管理站点上进行编辑的事物。
 * [django-websocket-redis, star:611](https://github.com/jrief/django-websocket-redis) ⭐ 892 | 🐛 100 | 🌐 Python | 📅 2025-03-03 - 为 Django 应用实现的 Websockets，使用 Redis 作为消息队列。
@@ -526,8 +526,8 @@
 
 ## CMS
 
-* [wagtail, star:4325](https://github.com/torchbox/wagtail/) ⭐ 20,746 | 🐛 1,017 | 🌐 Python | 📅 2026-11-27 - 一个新的 Django 内容管理系统。
-* [django-cms, star:4880](https://github.com/divio/django-cms/) ⭐ 10,684 | 🐛 18 | 🌐 Python | 📅 2026-12-01 - 易用且对开发者友好的 CMS。
+* [wagtail, star:4325](https://github.com/torchbox/wagtail/) ⭐ 20,766 | 🐛 1,017 | 🌐 Python | 📅 2026-11-27 - 一个新的 Django 内容管理系统。
+* [django-cms, star:4880](https://github.com/divio/django-cms/) ⭐ 10,685 | 🐛 18 | 🌐 Python | 📅 2026-12-01 - 易用且对开发者友好的 CMS。
 * [Mezzanine, star:3057](https://github.com/stephenmcd/mezzanine/) ⭐ 4,814 | 🐛 65 | 🌐 Python | 📅 2026-04-19 - 一个使用 Django 框架构建的内容管理平台。
 * [feincms, star:697](https://github.com/feincms/feincms/) ⭐ 1,160 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - 一个基于 Django 的 CMS，关注于扩展性和代码的简洁性。
 * [django-fiber, star:552](https://github.com/ridethepony/django-fiber) ⭐ 659 | 🐛 4 | 🌐 HTML | 📅 2026-11-17 - Django Fiber, 一个简单易用的 CMS，可用于所有的 Django 项目中。
@@ -539,7 +539,7 @@
 
 ## 电子商务
 
-* [django-oscar, star:2495](https://github.com/django-oscar/django-oscar) ⭐ 6,641 | 🐛 163 | 🌐 Python | 📅 2026-10-28 - Django 中基于领域驱动的电子商务框架。
+* [django-oscar, star:2495](https://github.com/django-oscar/django-oscar) ⭐ 6,642 | 🐛 161 | 🌐 Python | 📅 2026-12-02 - Django 中基于领域驱动的电子商务框架。
 * [Cartridge, star:523](https://github.com/stephenmcd/cartridge) ⭐ 710 | 🐛 32 | 🌐 Python | 📅 2024-02-22 - Django/Mezzanine 的电子商务应用。
 * [Lighting Fas Shop](http://www.getlfs.com/) - Lighting Fas Shop 是一个用 Django 构建的电子商务解决方案。
 * [Saleor](http://getsaleor.com) - 在 Python 和 Django 中使用的电子商务店铺。
@@ -548,14 +548,14 @@
 
 ## 其它
 
-* [Django packages, star:248](https://github.com/pydanny/djangopackages/) ⭐ 959 | 🐛 5 | 🌐 Python | 📅 2026-12-01 - Django Packages 是一个 Django 的可复用应用，站点，工具等的目录。
+* [Django packages, star:248](https://github.com/pydanny/djangopackages/) ⭐ 959 | 🐛 6 | 🌐 Python | 📅 2026-12-02 - Django Packages 是一个 Django 的可复用应用，站点，工具等的目录。
 * [Drum, star:319](https://github.com/stephenmcd/drum) ⭐ 388 | 🐛 6 | 🌐 Python | 📅 2017-01-30 - Reddit / Hacker News 的克隆版，使用 Django/Mezzanine。
 * [django-salted, star:329](https://github.com/wunki/django-salted/) ⚠️ Archived - 使用 Vagrant 的 Django 项目全栈 SaltStack 配置。（4 年前更新）
 * [koalixcrm, star:60](https://github.com/tfroehlich82/koalixcrm) ⭐ 83 | 🐛 26 | 🌐 Python | 📅 2017-12-29 - 适用于小业务的完美的 CRM/ERP。
 
 ## 项目管理
 
-* [taiga, star:3467](https://github.com/taigaio/taiga-back) ⭐ 859 | 🐛 100 | 🌐 Python | 📅 2026-11-29 - 敏捷，免费而且开源的项目管理工具，基于 Django 和 Angular。
+* [taiga, star:3467](https://github.com/taigaio/taiga-back) ⭐ 859 | 🐛 98 | 🌐 Python | 📅 2026-12-02 - 敏捷，免费而且开源的项目管理工具，基于 Django 和 Angular。
 * [ITSY, star:74](https://github.com/orges/itsy/) ⚠️ Archived - 问题跟踪系统。（3 年前更新）
 
 # 资源
@@ -576,7 +576,7 @@
 
 ## 网站
 
-* [Django packages](https://github.com/pydanny/djangopackages/) ⭐ 959 | 🐛 5 | 🌐 Python | 📅 2026-12-01 - Django Packages 是一个 Django 的可复用应用，站点，工具等的目录。
+* [Django packages](https://github.com/pydanny/djangopackages/) ⭐ 959 | 🐛 6 | 🌐 Python | 📅 2026-12-02 - Django Packages 是一个 Django 的可复用应用，站点，工具等的目录。
 * [Django Girls Tutorial](http://tutorial.djangogirls.org/) - 一篇有趣并且吸引人的教程，显示了如何使用 Django 创建一个 blog 并部署到 Heroku。
 * [Django Introduction](http://www.django-introduction.com/) - 一组可复用的幻灯片，可用于向更多人传授关于 Django 的知识。
 * [Django Sites](https://www.djangosites.org) - Django Sites 收集了基于 Django 的网站的案例。
@@ -593,7 +593,7 @@
 
 # 非 Python 包
 
-* [cookiecutter-django, star:2559](https://github.com/pydanny/cookiecutter-django) ⭐ 13,634 | 🐛 111 | 🌐 Python | 📅 2026-12-02 - 一个 cookiecutter 模板，用于快速创建 Django 项目。
+* [cookiecutter-django, star:2559](https://github.com/pydanny/cookiecutter-django) ⭐ 13,633 | 🐛 95 | 🌐 Python | 📅 2026-12-03 - 一个 cookiecutter 模板，用于快速创建 Django 项目。
 
 ## 外部文档
 
@@ -623,4 +623,4 @@ By contributing you agree to abide by the Code of Merit.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
